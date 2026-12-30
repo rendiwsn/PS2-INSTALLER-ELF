@@ -19,11 +19,16 @@ typedef struct { const char *label; const char *file; } Item;
 
 /* Ubah nama file di sini sesuai installer milikmu */
 static const Item items[] = {
-    {"FMCB Installer",     "FMCB.ELF"},
-    {"Fortuna Installer",  "FORTUNA.ELF"},
-    {"Fortuna Fork",       "FORTUNAFORK.ELF"},
-    {"Funtuna Installer",  "FUNTUNA.ELF"},
-    {"OpenGate Installer", "OPENGATE.ELF"},
+    {"FMCBinst-1953", "FMCBinst-1953/FMCBInstaller.elf"},
+    {"FMCBinst-1963", "FMCBinst-1963/FMCBInstaller.elf"},
+    {"FMCBinst-1964", "FMCBinst-1964/FMCBInstaller.elf"},
+    {"FMCBinst-1965", "FMCBinst-1965/FMCBInstaller.elf"},
+    {"FMCBinst-1966", "FMCBinst-1966/FMCBInstaller.elf"},
+    {"Free_McBoot_1.8b", "Free_McBoot_1.8b/FREE_MCBOOT.ELF"},
+    {"FunTuna-Fork_Installer", "FunTuna-Fork_Installer.ELF"},
+    {"OPENGATE OPL 1.2", "OPENGATE OPL 1.2.ELF"},
+    {"OPENGATE_INSTALLER", "OPENGATE_INSTALLER.ELF"},
+    {"OPENGATE_PS2LAUNCHER", "OPENGATE_PS2LAUNCHER.ELF"},
 };
 #define COUNT ((int)(sizeof(items) / sizeof(items[0])))
 
